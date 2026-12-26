@@ -1,0 +1,9 @@
+node_modules/
+app/node_modules/
+app/dist/
+# Keep real hospital/nurse data and roster photos out of public GitHub repositories
+app/src/data/dec2026Real.local.ts
+*.local.json
+IMG_*.jpg
+IMG_*.jpeg
+
