@@ -1,4 +1,4 @@
-name: Deploy PICU Duty Roster to GitHub Pages
+name: Deploy Nura to GitHub Pages
 
 on:
   push:
